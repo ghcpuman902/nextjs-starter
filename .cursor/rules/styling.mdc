@@ -7,3 +7,4 @@ alwaysApply: false
 - Prefer semantic Tailwind tokens (`bg-background`, `text-foreground`, `text-primary`) over hardcoded colours.
 - Mobile-first; check narrow widths before desktop polish.
 - Compose existing `components/ui/` parts before writing new primitives. Details: `docs/design-system.md`.
+- Before UI work read `docs/DESIGN-BRIEF.md` and the taste skills `emil-design-eng`, `better-ui`, `de-slop-ui-hierarchy`; run the taste pass in `docs/agent-workflow.md` before done.

@@ -39,6 +39,14 @@ pnpm dev
 - Use semantic design tokens (`primary`, `background`, `muted-foreground`) — see [design-system.md](./design-system.md).
 - shadcn/ui components live in `components/ui/`; compose them rather than reinventing primitives.
 
+## Taste pass before done
+
+For any UI change:
+
+1. Screenshot the key screens (mobile + desktop) with your browser tool, `agent-browser`, or Playwright with `channel: "chrome"`.
+2. Compare against the refs in [DESIGN-BRIEF.md](./DESIGN-BRIEF.md); review with `emil-design-eng`'s review format (before/after/why table), plus `better-ui` and `de-slop-ui-hierarchy` checks.
+3. Fix what you find, re-screenshot, then say done.
+
 ## Agent scope
 
 - Do not add marketing landing pages or product-specific copy unless asked.

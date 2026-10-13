@@ -16,6 +16,7 @@ Next.js 16.4 (App Router, Turbopack) · React 19.3 · TypeScript · Tailwind 4 �
 - **Never start `pnpm dev` / `pnpm start` unless the user asks.** If one is running, `.next/dev/lock` has its URL — reuse it.
 - Runtime checks (incl. the `next-dev-loop` skill): use `/_next/mcp` plus **your own built-in browser/preview or browser MCP first**; `agent-browser` / headless Chrome only if you have none. This overrides the skill's agent-browser requirement.
 - Never commit `.env.local` or secrets. Agent scratch goes in git-ignored `_agent/`.
+- UI work: read docs/DESIGN-BRIEF.md and the taste skills (emil-design-eng, better-ui, de-slop-ui-hierarchy) before building.
 - Keep diffs small; no big refactors or marketing copy unless asked.
 - Fixing a bug/test/check: name the cause first, fix that, not the symptom; no retries, skips or loosened asserts to go green.
 
