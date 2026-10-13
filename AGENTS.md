@@ -10,13 +10,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # Project rules
 
-Next.js 16.3 (App Router, Turbopack) · React 19.3 · TypeScript · Tailwind 4 · shadcn/ui (base-nova, Base UI) · pnpm 11.
+Next.js 16.4 (App Router, Turbopack) · React 19.3 · TypeScript · Tailwind 4 · shadcn/ui (base-nova, Base UI) · pnpm 11.
 
 - Use **pnpm** only. Before handing back: `pnpm lint && pnpm typecheck && pnpm build`.
 - **Never start `pnpm dev` / `pnpm start` unless the user asks.** If one is running, `.next/dev/lock` has its URL — reuse it.
 - Runtime checks (incl. the `next-dev-loop` skill): use `/_next/mcp` plus **your own built-in browser/preview or browser MCP first**; `agent-browser` / headless Chrome only if you have none. This overrides the skill's agent-browser requirement.
 - Never commit `.env.local` or secrets. Agent scratch goes in git-ignored `_agent/`.
 - Keep diffs small; no big refactors or marketing copy unless asked.
+- Fixing a bug/test/check: name the cause first, fix that, not the symptom; no retries, skips or loosened asserts to go green.
 
 # Where to look
 

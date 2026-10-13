@@ -30,7 +30,7 @@ This project overrides `next-dev-loop`'s browser choice. The vendored `SKILL.md`
 
 1. Framework view: always `/_next/mcp` on the running dev server (URL in `.next/dev/lock`; default `http://localhost:3000/_next/mcp`).
 2. Browser view: use the browser tooling your agent already has — Cursor's built-in browser, Claude Code / Codex preview or browser MCP (Playwright MCP, Chrome DevTools MCP), etc. Map the skill's `agent-browser` steps (open, console, network, DOM/React tree, screenshot) to the nearest equivalent your tool offers.
-3. Fallback only: if the agent has no built-in browser tooling, use `agent-browser` (`npm i -g agent-browser@latest`, optional) or a headless Chrome/Playwright script. Ignore the skill's "refuse if agent-browser is missing" rule.
+3. Fallback only: if the agent has no built-in browser tooling, use `agent-browser` (points at the user's everyday Chrome) for Claude/CLI, or Playwright with `channel: 'chrome'`; never install bundled chromium or Chrome for Testing. Ignore the skill's "refuse if agent-browser is missing" rule.
 
 Next.js 16.3 retired the old docs-only Next.js skills (`next-best-practices` etc.); the managed block in `AGENTS.md` plus `node_modules/next/dist/docs/` replace them. Do not reinstall them.
 
